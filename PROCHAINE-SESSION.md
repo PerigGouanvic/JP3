@@ -7,6 +7,9 @@
 - Décidé 2026-12-05 : le manuel ne dit que ce qui tient aujourd'hui ; l'histoire (apparition des idées, abandons, citations FR) va dans `content/en/manual/ARCHAEOLOGY.md`, liée par *Origins ↗* en fin de section. Futur type de contenu « satellite » du .ada, à ajouter à la spec du dépôt ada-format.
 - Grand ménage à faire : le manuel (2660 lignes) contient environ 80 passages datés et 23 citations « FR original » à déplacer.
 
+## Décision tranchée 2026-12-05
+- **Frontière et pôle pour chaque P.** Frontière = l'exclusion via negativa du §2 (la franchir, ce n'est plus JP³). Pôle = attracteur jamais atteint (allure : rythme purement intérieur qui fait du bien ; sur place : stationnaire parfait ; chez soi : espace parfaitement à soi). La pratique se fait entre les deux ; le freinage devant un meuble est une impureté de l'allure sans franchir la frontière. Le §2.5 (re-pondération) devient le mouvement dans ces zones. Règle la décision en attente n° 3. À rédiger dans §2 et §2.5.
+
 ## Idées de Perig à intégrer (discutées, pas encore écrites dans le manuel)
 1. **Les 3 P comme attracteurs / asymptotes.** Aucun P n'est pur : in place (on dérive vers l'avant, et il faut bien se déplacer pour les tâches), own place (on ne parcourt pas toute sa maison), own pace (on ne contrôle pas l'environnement comme sur un tapis). Touche §1.2 (le cube suppose des axes indépendants), §2, §2.5 (re-pondération), décision en attente n° 3.
 2. **Tension productive entre P.** Le slalom entre les meubles n'existe pas encore dans le manuel. Au parc ou sur tapis, changer de vitesse est une décision ; chez soi, l'obstacle impose de freiner, bifurquer, changer de rythme : tension entre Own Place et Own Pace, travail de contrôle moteur. Le praticien choisit vers quel pôle il penche (slalom ou retour au stationnaire devant sa table). Situer §3.1 (qui dit que le lieu protège le rythme) : vrai près du pôle stationnaire.
