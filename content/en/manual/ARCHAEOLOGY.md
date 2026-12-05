@@ -6,6 +6,18 @@ Entries follow the manual's numbering.
 
 ---
 
+## §2.1.4 Backward jogging
+
+Source: `drafts/silly walks.md` (practice description and a Perplexity literature summary), long left out of the manual; integrated 2026-12-05. Perig had tried running backward in public and found that few people have the self-assurance for it, which ties the practice to Own Place. In the same conversation he classed it among the silly walks.
+
+> *FR original:* « Je range la course à reculons dans la catégorie des Silly walks/silly joggings du manuel. Je vois ça tout ça comme un ensemble de contraintes auto-imposées qui contrairement au slalom viennent chercher les points de vulnérabilité que le praticien diagnostique chez lui-même. »
+
+Open point raised the same day, to be carried into §6.3: §2.1.2 says silly walks are not attentive variants, yet going deliberately after one's vulnerabilities is attentive. Perig's answer: self-observation is a gradient, never zero, and its weight depends on where one is in the session.
+
+> *FR original:* « je pense que l'observation de soi c'est un gradient. On n'est jamais dans une non observation de soi. Et si je commence à faire du slalom sans aucun réchauffement je vais m'observer vraiment beaucoup et ça va être très lourd et je vais abandonner. Si par contre je décide de faire du slalom après avoir fait un départ doux et rythmé comme j'ai établi ce matin je vais pouvoir me promener entre les meubles sans trop me poser de questions. La différence est tout à fait remarquable. »
+
+---
+
 ## §2.2 At Your Own Pace
 
 **Start.** First design (until 2026-12): an ultra-slow start, 10–15 minutes at a "barely perceptible", "too easy", even "boring" pace, meant to contain the oxygen deficit, stabilise ventilation and protect the tissues. Boredom was to prompt a rise in tempo ("progression through boredom").
