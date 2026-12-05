@@ -32,6 +32,7 @@
     - [§2.1.1 The threshold of perceptive solitude — a tacit prerequisite](#211-the-threshold-of-perceptive-solitude--a-tacit-prerequisite)
     - [§2.1.2 Own Place welcomes bodily exaggeration — "normal" is relative to the starting state](#212-own-place-welcomes-bodily-exaggeration--normal-is-relative-to-the-starting-state)
     - [§2.1.3 Furtive JP³ / standing JP³ — a variant born from the solitude constraint](#213-furtive-jp³--standing-jp³--a-variant-born-from-the-solitude-constraint)
+    - [§2.1.4 Backward jogging — the silly walk that only Own Place makes possible](#214-backward-jogging--the-silly-walk-that-only-own-place-makes-possible)
   - [§2.2 At Your Own Pace — à son rythme](#22-at-your-own-pace--à-son-rythme)
   - [§2.3 In Place — sur place](#23-in-place--sur-place)
     - [§2.3.1 JP³ is In Place — never speak of "coming back in" or "going out"](#231-jp³-is-in-place--never-speak-of-coming-back-in-or-going-out)
@@ -412,6 +413,38 @@ Several insights followed, in order:
 6. **The key biomechanical marker.** In this form the **knees are clearly flexed**. When they are not flexed enough, one falls back into a sprinter's posture, which is *not* what is wanted.
 
 The episode matters for three reasons. First, it **partly resolves the threshold of perceptive solitude**: the constraint (being observable) produced its own way out (an invisible form), and that way out is biomechanically *better* than the spontaneous form. The obstacle became the teacher. Second, it takes the basic promise of JP³ (no gym, no equipment, no dedicated moment) to its most integrated form. Third, it opens a variant that can be formalised, called "furtive", "standing" or "integrated" JP³ (see §5.5.2, and the incident regime in §3.2.4).
+
+#### §2.1.4 Backward jogging — the silly walk that only Own Place makes possible
+
+> **source:** `drafts/silly walks.md` (practice description and Perplexity summary); conversation of 2026-12-05.
+
+Backward walking and running (retro locomotion) have been popularised by Ben Patrick ("Knees Over Toes Guy"), mostly in loaded form: the backward sled drag, and an indoor "resisted treadmill" sold as its analogue. Practised without load, backward locomotion is what Patrick himself calls the easiest form of knees-over-toes training. JP³ offers a way to practise it with no equipment and no travel, and this is a consequence of the Own Place P rather than an added technique.
+
+**The practice as Perig does it.** In about 8 metres of free indoor space, he covers about 6 metres, jogging forward and then backward, keeping a safety margin of about one metre at each end. Each crossing takes roughly 7 strides forward and 10 strides backward, with a propulsion clearly above a slow backward walk, which places it in the register of backward running rather than retro walking. The short back-and-forth format adds a deceleration and re-acceleration at every change of direction.
+
+**Why it belongs to Own Place.** Two barriers usually keep people from running backward, and the home removes both.
+
+1. **Safety without sight.** The main danger of backward locomotion is the fall, since one does not see where one is going. Clinical protocols answer it with therapists, parallel bars or harnesses. At home, what replaces sight is a space one knows by heart and has cleared beforehand. This is the exact reverse of the slalom between furniture (not yet written into this manual; see `PROCHAINE-SESSION.md`): the same P is used here to *remove* obstacles, where the slalom plays with them.
+2. **The gaze.** Few people have enough self-assurance to run backward in a park. Perig tried it. Backward jogging is a textbook case of the non-normed bodily exaggeration that §2.1.2 (point 3) places at the heart of Own Place, and its feasibility depends on the threshold of perceptive solitude (§2.1.1).
+
+**Relation to In Place.** In Place is never pure: the practitioner tends to drift forward, and this is accepted (§2.5). Backward jogging is the same drift in the opposite direction. The stationary pole can then be understood as the point of balance between two drifts.
+
+**A self-imposed constraint.** Perig classes backward jogging among the silly walks. He describes them as a set of self-imposed constraints which, unlike the slalom, go looking for the points of vulnerability that the practitioner has diagnosed in himself. The two meet on one point. Ordinary running settles into tensions and repetitive patterns that avoid certain pains. An obstacle that must be walked around wakes, against our will, movements we would otherwise have avoided. The silly walk goes after those movements deliberately.
+
+> *FR original:* « Je range la course à reculons dans la catégorie des Silly walks/silly joggings du manuel. Je vois ça tout ça comme un ensemble de contraintes auto-imposées qui contrairement au slalom viennent chercher les points de vulnérabilité que le praticien diagnostique chez lui-même. »
+
+**Mechanistic hypotheses (from practice and a Perplexity literature summary, to be verified source by source).**
+
+- In backward progression the roles of the leg muscles are inverted: the quadriceps works concentrically and isometrically during stance, and the tibialis anterior controls the placement of first contact. Patellofemoral compression is reduced, which is one reason backward walking is used in knee rehabilitation.
+- At each backward stride the knee naturally travels over the toes, the joint pattern Patrick seeks, with a marked recruitment of the vastus medialis.
+- The energy cost of backward running is higher than forward running at the same speed.
+- **The inverted plantar tripod.** In backward progression the first contact is made with the forefoot rather than the heel, so the initial load falls directly on the head of the first metatarsal, without prior cushioning. Energetic propulsion amplifies this load and is expected to call on the stabilising chain of the first ray (fibularis longus, tibialis posterior, abductor hallucis) and the hallux flexors. This stimulus, absent from Patrick's knee-centred discourse, may be the most specific contribution of the JP³ forward/backward format. It is a hypothesis.
+
+**Status of the evidence.** Most published studies of backward walking concern clinical populations (knee osteoarthritis, stroke, Parkinson's disease, cerebral palsy), mostly in small trials. A 2019 meta-analysis (Clin Rehabil 33(2):171–182) found backward walking added to conventional physiotherapy effective in knee osteoarthritis and found too little evidence to conclude for other gait impairments. These results say nothing about the absence of benefit in other populations. The benefits above are therefore presented as hypotheses drawn from practice.
+
+**Open point.** §2.1.2 states that silly walks are not attentive variants, in keeping with the ego/echo doctrine (§6.3). Going deliberately after one's own vulnerabilities is attentive. Perig's observation of 2026-12-05 suggests a resolution: self-observation is a gradient, never zero, and its weight depends on the moment. Slalom started cold calls for heavy self-observation and leads to giving up. The same slalom after a gentle, rhythmic start can be done between the furniture without asking oneself many questions. Pending integration into §6.3 (see also pending decision 4 in `PROCHAINE-SESSION.md`).
+
+> *FR original:* « je pense que l'observation de soi c'est un gradient. On n'est jamais dans une non observation de soi. Et si je commence à faire du slalom sans aucun réchauffement je vais m'observer vraiment beaucoup et ça va être très lourd et je vais abandonner. Si par contre je décide de faire du slalom après avoir fait un départ doux et rythmé comme j'ai établi ce matin je vais pouvoir me promener entre les meubles sans trop me poser de questions. La différence est tout à fait remarquable. »
 
 ---
 

@@ -1,3 +1,18 @@
+# Séance du 2026-12-05 (conversation mobile, Perig + Claude)
+
+## Fait
+- §2.1.4 ajouté au manuel : course à reculons (silly walk que seul Own Place rend possible), tiré de `drafts/silly walks.md`, qui n'avait jamais été intégré. Entrée ajoutée à la table des matières.
+
+## Idées de Perig à intégrer (discutées, pas encore écrites dans le manuel)
+1. **Les 3 P comme attracteurs / asymptotes.** Aucun P n'est pur : in place (on dérive vers l'avant, et il faut bien se déplacer pour les tâches), own place (on ne parcourt pas toute sa maison), own pace (on ne contrôle pas l'environnement comme sur un tapis). Touche §1.2 (le cube suppose des axes indépendants), §2, §2.5 (re-pondération), décision en attente n° 3.
+2. **Tension productive entre P.** Le slalom entre les meubles n'existe pas encore dans le manuel. Au parc ou sur tapis, changer de vitesse est une décision ; chez soi, l'obstacle impose de freiner, bifurquer, changer de rythme : tension entre Own Place et Own Pace, travail de contrôle moteur. Le praticien choisit vers quel pôle il penche (slalom ou retour au stationnaire devant sa table). Situer §3.1 (qui dit que le lieu protège le rythme) : vrai près du pôle stationnaire.
+3. **Départ par le rythme qui fait du bien.** Remplace le départ « lent et ennuyeux » (§2.2) : se fixer mentalement un rythme agréable, le reproduire avec un minimum d'effort (pieds, chevilles, corps) ; c'est l'intensité qui change, pas la vitesse ; le rythme lui-même peut changer en cours de route si un autre fait plus de bien. À distinguer de la cadence fixe du slow jogging critiquée au §1.2.
+4. **Trois sources de contraintes** (proposition de Claude, à valider) : le lieu (obstacles, slalom), les autres (JP³ furtif §2.1.3), soi-même (silly walks, course à reculons §2.1.4). Toutes cassent les évitements.
+5. **L'observation de soi est un gradient** (jamais nulle) ; le départ doux et rythmé l'allège assez pour que le slalom se fasse sans trop se poser de questions. Piste pour la décision n° 4 et §6.3.
+6. Vérifier une à une les sources Perplexity de `drafts/silly walks.md` avant d'en faire des affirmations.
+
+---
+
 # Brief — MANUAL.md après le chantier du 2026-11-14 (0h18–0h35)
 
 ## Fait
