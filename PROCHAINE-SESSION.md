@@ -3,7 +3,8 @@
 2. Grand ménage archéologique : section par section, déplacer vers ARCHAEOLOGY.md l'histoire, les dates, les citations FR ; texte principal au présent ; lien *Origins ↗* en fin de section. Montrer chaque passage à Perig avant d'enregistrer.
 3. Points de rédaction restants : phrase « not attentive variants » du §2.1.2 (gradient d'observation, vers §6.3) ; deux familles de contraintes (environnement / auto-imposées) ; paragraphe « état des preuves » du §2.1.4 (principal ou satellite ?) ; vérification des sources Px du §2.1.4.
 4. Anciennes décisions de novembre (plus bas) : n° 3 réglée par frontière/pôle ; n° 1 et 2 (ordre des P) peut-être caduques avec le cube ; n° 4 à rapprocher du gradient d'observation.
-5. Hors dépôt : ajouter le type de contenu « archéologie » (satellite) à la spec du dépôt ada-format. Retour au monde : la carte en cube comme première image de la banque pédagogique.
+5. Pieds nus et chez-soi : le manuel ne dit nulle part pourquoi le pieds-nus ne se pratique pas dehors (dangers du sol, regard des autres, règlements à vérifier). Seule mention : « Barefoot practice, which is easy at home » (§2.1). Faire le lien explicite : pieds nus = condition d'accès (§2.3.2), et seul le chez-soi la rend librement praticable.
+6. Hors dépôt : ajouter le type de contenu « archéologie » (satellite) à la spec du dépôt ada-format. Retour au monde : la carte en cube comme première image de la banque pédagogique.
 
 ---
 
