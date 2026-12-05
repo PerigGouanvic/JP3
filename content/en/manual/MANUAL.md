@@ -452,9 +452,11 @@ Backward walking and running (retro locomotion) have been popularised by Ben Pat
 
 At Your Own Pace is the heart of JP³'s adaptability. **What it excludes** is any imposed rhythm. **What it enables** is intensity regulated entirely by the individual. Its **mechanistic function** depends on three elements.
 
-- **An ultra-slow start.** For the first 10–15 minutes the protocol runs at a "barely perceptible", "too easy", even "boring" pace. This slow start is meant to contain the oxygen deficit, stabilise ventilation and protect the tissues.
+- **A start by rhythm.** Settle mentally on a rhythm that feels good, then reproduce it with the feet, the ankles and the whole body, with the least possible effort. It is a way of inhabiting one's body with a rhythm that does good, and it is the easiest entry, above all on days when one has no desire at all. What rises afterwards is intensity, not speed. The rhythm itself is not fixed: if another one feels better along the way, one moves to it.
 - **Listening to sensations.** The practitioner relies on bodily sensations: the ability to speak in full sentences (the "talk test") and the overall sense of being able to keep up this intensity for 60–90 minutes. Any sudden acceleration of breathing is a signal to slow down.
-- **Progression through boredom.** Intensity can rise naturally, through self-regulation rather than willpower: boredom prompts an increase in tempo. The progression happens without any friction of decision.
+- **Progression without decision.** Intensity rises through self-regulation rather than willpower: the body, settled in its rhythm, asks for more engagement.
+
+*[Origins ↗](ARCHAEOLOGY.md#22-at-your-own-pace)*
 
 ---
 
