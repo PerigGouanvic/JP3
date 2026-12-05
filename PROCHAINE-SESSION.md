@@ -1,3 +1,12 @@
+# À FAIRE à la prochaine séance (grand ménage)
+1. Réécrire §1.2 avec le cube unifié, puis §2 et §2.5 avec frontière/pôle et l'axe chez-soi = maîtrise de l'environnement ; ajouter le slalom (nouveau passage) et situer §3.1.
+2. Grand ménage archéologique : section par section, déplacer vers ARCHAEOLOGY.md l'histoire, les dates, les citations FR ; texte principal au présent ; lien *Origins ↗* en fin de section. Montrer chaque passage à Perig avant d'enregistrer.
+3. Points de rédaction restants : phrase « not attentive variants » du §2.1.2 (gradient d'observation, vers §6.3) ; deux familles de contraintes (environnement / auto-imposées) ; paragraphe « état des preuves » du §2.1.4 (principal ou satellite ?) ; vérification des sources Px du §2.1.4.
+4. Anciennes décisions de novembre (plus bas) : n° 3 réglée par frontière/pôle ; n° 1 et 2 (ordre des P) peut-être caduques avec le cube ; n° 4 à rapprocher du gradient d'observation.
+5. Hors dépôt : ajouter le type de contenu « archéologie » (satellite) à la spec du dépôt ada-format. Retour au monde : la carte en cube comme première image de la banque pédagogique.
+
+---
+
 # Séance du 2026-12-05 (conversation mobile, Perig + Claude)
 
 ## Fait
@@ -12,6 +21,7 @@
 - **Le cube comme carte.** Trois axes x, y, z (un par P), chacun de 0 (frontière) à 1 (pôle, inatteignable) ; cube de pratique [0,1]³ ; valeurs négatives = de l'autre côté d'une frontière (tapis roulant, parc). Les pratiques y sont des nuages (pas des points), une séance est un trajet, certaines zones sont inaccessibles parce que les axes interagissent. Positions = jugements relatifs, pas mesures. Projet graphique de Perig.
 - **Axe chez-soi = degré de maîtrise de son environnement**, physique et social. Le regard d'autrui = obstacle qu'on ne contrôle pas, qui agit sur l'intention (bloque le geste) plutôt que sur la trajectoire ; gradient (proche vs inconnu). Placement : slalom haut sur chez-soi, bas sur sur-place ; JP³ furtif plus bas sur chez-soi ; course à reculons exige le chez-soi le plus haut.
 - **Cube unifié (remplace le « volume » du §1.2).** Les axes mesurent le degré d'engagement du pratiquant dans chaque P ; l'environnement fixe jusqu'où on peut monter sur chaque axe. Une séance est un parcours de (0,0,0) vers (1,1,1), en gros le long de la diagonale ; les écarts (slalom, etc.) sont la re-pondération. Le long de la diagonale, au degré t : produit des trois P = t³ (la courbe x³), somme = 3t (la droite 3x). La comparaison 3x / x³ du §1.2 = trois P qui s'additionnent contre trois P qui se multiplient. Espace, volume et courbe = une seule image. À réécrire dans §1.2.
+- **Départ rythmé et §1.2.** La prédiction des 5 minutes tient : elle porte sur l'énergie, pas sur l'agrément (le départ rythmé rend supportable la zone d'« apparent gaspillage »). Remplacer « JP³ prescribes no floor at all » par « JP³ imposes no floor: the practitioner's own rhythm is a point of entry, not a minimum ».
 
 ## Idées de Perig à intégrer (discutées, pas encore écrites dans le manuel)
 1. **Les 3 P comme attracteurs / asymptotes.** Aucun P n'est pur : in place (on dérive vers l'avant, et il faut bien se déplacer pour les tâches), own place (on ne parcourt pas toute sa maison), own pace (on ne contrôle pas l'environnement comme sur un tapis). Touche §1.2 (le cube suppose des axes indépendants), §2, §2.5 (re-pondération), décision en attente n° 3.
